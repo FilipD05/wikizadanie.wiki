@@ -1,12 +1,12 @@
 # Instalacja
-<p> To narzędzie jest dostarczone wraz z <p>JDK<p> przez firmę Oracle</p>
+<p> To narzędzie jest dostarczone wraz z <code>JDK</code> przez firmę Oracle</p>
 
 ## Użycie
-<p>javadoc [packages|source-files] [options][@files]</p>
+<code>javadoc [packages|source-files] [options][@files]</code>
 
-<p>javadoc 4TP.java</p>
+<code>javadoc 4TP.java</code>
 
-<p>javadoc *.java</p>
+<code>javadoc *.java</code>
 
 # Wynik
 
